@@ -5,8 +5,6 @@ The connectors' `[tool.uv.sources]` entries are ignored by `uv tool install`, so
 passed to every install explicitly at its own pin.
 """
 
-from __future__ import annotations
-
 from dataclasses import dataclass
 
 GITHUB_OWNER = "lucasrhode95"

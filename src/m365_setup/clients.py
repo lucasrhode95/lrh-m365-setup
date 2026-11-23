@@ -5,8 +5,6 @@ Code is changed through its own CLI. Each file is backed up before the first cha
 other names are never touched; entries elsewhere that run the same connector are reported as duplicates.
 """
 
-from __future__ import annotations
-
 import json
 import os
 import shutil

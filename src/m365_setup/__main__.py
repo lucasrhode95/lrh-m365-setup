@@ -1,7 +1,5 @@
 """Command line: open the setup page, or run the same steps in the console with `--no-ui`."""
 
-from __future__ import annotations
-
 import argparse
 import logging
 import sys
