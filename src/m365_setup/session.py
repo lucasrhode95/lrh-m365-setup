@@ -4,8 +4,6 @@ The run happens on one worker thread. The web page polls `snapshot()`; the CLI p
 callbacks. Device codes are only shown to the person; they are never logged or written to disk.
 """
 
-from __future__ import annotations
-
 import logging
 import threading
 from collections.abc import Callable, Sequence

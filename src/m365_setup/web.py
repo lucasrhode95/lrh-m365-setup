@@ -4,8 +4,6 @@ Every request must carry the run's token (query on the page, header on the API) 
 header, so another site in the browser cannot drive the installer or read the device code.
 """
 
-from __future__ import annotations
-
 import secrets
 import socket
 import threading
